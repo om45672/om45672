@@ -96,6 +96,6 @@
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=om45672&bg_color=13171F&color=8B949E&line=39D353&point=E6EDF3&area=true&area_color=26A641&border_color=262C36&radius=12&custom_title=%3E%20CONTRIBUTION%20GRAPH" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=om45672&bg_color=13171F&color=8B949E&title_color=39D353&line=39D353&point=E6EDF3&area=true&area_color=26A641&border_color=262C36&radius=12&custom_title=CONTRIBUTION%20GRAPH" width="100%" alt="Activity Graph" />
 
 </div>
