@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 132" width="400" height="132">
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } }
+    .sprite { animation: glow 3s ease-in-out 2.1s infinite; }
+  </style>
+  <rect x="1" y="1" width="398" height="130" rx="12" fill="#13171f" stroke="#262c36" stroke-width="1.5"/>
+  <rect x="18" y="22" width="84" height="84" rx="10" fill="#142238"/>
+  <g class="sprite" transform="translate(30,34) scale(10)" fill="#58a6ff">
+    <rect x="1" y="0" width="4" height="1"/><rect x="0" y="1" width="6" height="2"/>
+    <rect x="1" y="1" width="1" height="1" fill="#142238"/><rect x="4" y="1" width="1" height="1" fill="#142238"/>
+    <rect x="1" y="3" width="4" height="1"/><rect x="0" y="4" width="2" height="1"/><rect x="4" y="4" width="2" height="1"/>
+    <rect x="2" y="5" width="2" height="1"/>
+  </g>
+  <text class="sans" x="118" y="46" fill="#e6edf3" font-size="17" font-weight="700">codegrid</text>
+  <text class="sans" x="118" y="68" fill="#8b949e" font-size="13">Full-stack web app deployed on Vercel</text>
+  <text class="mono" x="118" y="102" fill="#39d353" font-size="12" font-weight="700">★ Live App</text>
+  <rect x="292" y="92" width="10" height="10" rx="2" fill="#3178c6"/>
+  <text class="mono" x="308" y="101" fill="#8b949e" font-size="12">TypeScript</text>
+</svg>

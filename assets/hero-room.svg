@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370">
+  <defs>
+    <clipPath id="winClip">
+      <rect x="50" y="72" width="148" height="108"/>
+    </clipPath>
+    <clipPath id="termClip">
+      <rect x="304" y="106" width="192" height="100"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+      @keyframes scrollLog {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-96px); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatZ1 {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        25% { opacity: 0.9; }
+        100% { transform: translate(12px, -36px); opacity: 0; }
+      }
+      @keyframes floatZ2 {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        25% { opacity: 0.7; }
+        100% { transform: translate(14px, -34px); opacity: 0; }
+      }
+      @keyframes cloudDrift {
+        0% { transform: translateX(-45px); }
+        100% { transform: translateX(165px); }
+      }
+      @keyframes lampPulse {
+        0%, 100% { opacity: 0.10; }
+        50% { opacity: 0.20; }
+      }
+      @keyframes steamRise {
+        0% { transform: translateY(0px); opacity: 0; }
+        40% { opacity: 0.55; }
+        100% { transform: translateY(-18px); opacity: 0; }
+      }
+      @keyframes tick {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .log-scroll { animation: scrollLog 10s linear infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .z1 { animation: floatZ1 3.2s ease-in-out infinite; }
+      .z2 { animation: floatZ2 3.2s ease-in-out 1.6s infinite; }
+      .cloud { animation: cloudDrift 22s linear infinite; }
+      .lamp-glow { animation: lampPulse 4s ease-in-out infinite; }
+      .steam1 { animation: steamRise 2.6s ease-out infinite; }
+      .steam2 { animation: steamRise 2.6s ease-out 1.3s infinite; }
+      .clock-min { transform-origin: 688px 76px; animation: tick 60s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Room Container & Striped Wallpaper -->
+  <rect width="800" height="370" rx="14" fill="#141b2d"/>
+  <g fill="#192238">
+    <rect x="0" y="0" width="24" height="306"/>
+    <rect x="48" y="0" width="24" height="306"/>
+    <rect x="96" y="0" width="24" height="306"/>
+    <rect x="144" y="0" width="24" height="306"/>
+    <rect x="192" y="0" width="24" height="306"/>
+    <rect x="240" y="0" width="24" height="306"/>
+    <rect x="288" y="0" width="24" height="306"/>
+    <rect x="336" y="0" width="24" height="306"/>
+    <rect x="384" y="0" width="24" height="306"/>
+    <rect x="432" y="0" width="24" height="306"/>
+    <rect x="480" y="0" width="24" height="306"/>
+    <rect x="528" y="0" width="24" height="306"/>
+    <rect x="576" y="0" width="24" height="306"/>
+    <rect x="624" y="0" width="24" height="306"/>
+    <rect x="672" y="0" width="24" height="306"/>
+    <rect x="720" y="0" width="24" height="306"/>
+    <rect x="768" y="0" width="24" height="306"/>
+  </g>
+
+  <!-- Wooden Floor -->
+  <rect x="0" y="304" width="800" height="6" fill="#2d2017"/>
+  <rect x="0" y="310" width="800" height="60" fill="#4a3525"/>
+  <rect x="0" y="328" width="800" height="2" fill="#3a281c"/>
+  <rect x="0" y="348" width="800" height="2" fill="#3a281c"/>
+  <rect x="0" y="356" width="800" height="14" rx="14" fill="#4a3525"/>
+
+  <!-- Window -->
+  <rect x="42" y="64" width="164" height="124" fill="#0d1117"/>
+  <rect x="50" y="72" width="148" height="108" fill="#5da9ff"/>
+  <g clip-path="url(#winClip)">
+    <rect x="150" y="88" width="24" height="24" fill="#ffd43b"/>
+    <rect x="146" y="92" width="32" height="16" fill="#ffd43b"/>
+    <rect x="154" y="84" width="16" height="32" fill="#ffd43b"/>
+    <g class="cloud" fill="#ffffff" opacity="0.92">
+      <rect x="55" y="96" width="36" height="10"/>
+      <rect x="63" y="88" width="20" height="8"/>
+    </g>
+  </g>
+  <rect x="120" y="64" width="8" height="124" fill="#0d1117"/>
+  <rect x="42" y="122" width="164" height="8" fill="#0d1117"/>
+  <rect x="34" y="188" width="180" height="8" fill="#6e4d38"/>
+
+  <!-- Potted Plant -->
+  <g>
+    <rect x="126" y="216" width="8" height="48" fill="#2ea043"/>
+    <rect x="108" y="230" width="18" height="8" fill="#39d353"/>
+    <rect x="108" y="222" width="8" height="8" fill="#39d353"/>
+    <rect x="134" y="222" width="22" height="8" fill="#39d353"/>
+    <rect x="134" y="242" width="18" height="8" fill="#2ea043"/>
+    <rect x="108" y="264" width="44" height="8" fill="#a85a32"/>
+    <rect x="114" y="272" width="32" height="38" fill="#8f4826"/>
+  </g>
+
+  <!-- OM45672 Pixel Nameplate -->
+  <rect x="306" y="34" width="188" height="38" rx="2" fill="#ece6d4" stroke="#0d1117" stroke-width="4"/>
+  <g transform="translate(318,43) scale(4)" fill="#161b22">
+    <rect x="0" y="0" width="5" height="1"/><rect x="0" y="4" width="5" height="1"/>
+    <rect x="0" y="1" width="1" height="3"/><rect x="4" y="1" width="1" height="3"/>
+    <rect x="6" y="0" width="1" height="5"/><rect x="10" y="0" width="1" height="5"/>
+    <rect x="7" y="1" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/>
+    <rect x="12" y="0" width="1" height="3"/><rect x="12" y="2" width="5" height="1"/><rect x="16" y="0" width="1" height="5"/>
+    <rect x="18" y="0" width="5" height="1"/><rect x="18" y="1" width="1" height="1"/>
+    <rect x="18" y="2" width="5" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="18" y="4" width="5" height="1"/>
+    <rect x="24" y="0" width="5" height="1"/><rect x="24" y="0" width="1" height="5"/>
+    <rect x="24" y="2" width="5" height="1"/><rect x="28" y="2" width="1" height="3"/><rect x="24" y="4" width="5" height="1"/>
+    <rect x="30" y="0" width="5" height="1"/><rect x="34" y="1" width="1" height="4"/>
+    <rect x="36" y="0" width="5" height="1"/><rect x="40" y="1" width="1" height="1"/>
+    <rect x="36" y="2" width="5" height="1"/><rect x="36" y="3" width="1" height="1"/><rect x="36" y="4" width="5" height="1"/>
+  </g>
+
+  <!-- Desk Lamp & Warm Glow -->
+  <polygon class="lamp-glow" points="238,160 286,160 310,238 214,238" fill="#f2cc60"/>
+  <rect x="256" y="160" width="6" height="72" fill="#2b313a"/>
+  <rect x="244" y="232" width="30" height="6" fill="#21262d"/>
+  <rect x="238" y="140" width="44" height="20" fill="#f2cc60"/>
+  <rect x="244" y="136" width="32" height="6" fill="#d4ac3f"/>
+
+  <!-- Monitor & Animated Terminal -->
+  <rect x="294" y="96" width="212" height="122" rx="4" fill="#2d333b"/>
+  <rect x="302" y="104" width="196" height="104" fill="#0d1117"/>
+  <g clip-path="url(#termClip)" class="mono" font-size="9.5">
+    <!-- COMMITS_START -->
+    <g class="log-scroll">
+      <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
+      <text x="310" y="134" fill="#79c0ff">init000 <tspan fill="#c9d1d9">waiting for first sync</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">....... <tspan fill="#8b949e">run update-monitor job</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">....... <tspan fill="#8b949e">from Actions tab</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">....... <tspan fill="#8b949e">updates every 6h</tspan></text>
+      <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
+      <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
+      <text x="310" y="230" fill="#79c0ff">init000 <tspan fill="#c9d1d9">waiting for first sync</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">....... <tspan fill="#8b949e">run update-monitor job</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">....... <tspan fill="#8b949e">from Actions tab</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">....... <tspan fill="#8b949e">updates every 6h</tspan></text>
+      <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
+    </g>
+    <!-- COMMITS_END -->
+    <rect class="cursor" x="486" y="196" width="6" height="9" fill="#39d353"/>
+  </g>
+
+  <!-- Monitor Stand -->
+  <rect x="390" y="218" width="20" height="16" fill="#30363d"/>
+  <rect x="368" y="232" width="64" height="6" fill="#484f58"/>
+
+  <!-- Coffee Mug & Steam -->
+  <rect class="steam1" x="502" y="204" width="3" height="6" fill="#8b949e"/>
+  <rect class="steam2" x="510" y="202" width="3" height="6" fill="#8b949e"/>
+  <rect x="498" y="214" width="18" height="24" fill="#e6edf3"/>
+  <rect x="516" y="220" width="6" height="12" fill="none" stroke="#e6edf3" stroke-width="3"/>
+
+  <!-- Desk -->
+  <rect x="220" y="238" width="360" height="14" fill="#6e4d38"/>
+  <rect x="220" y="238" width="360" height="3" fill="#855f46"/>
+  <rect x="236" y="252" width="14" height="58" fill="#523827"/>
+  <rect x="550" y="252" width="14" height="58" fill="#523827"/>
+
+  <!-- Office Chair -->
+  <rect x="414" y="216" width="10" height="46" fill="#3b434e"/>
+  <rect x="384" y="258" width="46" height="10" fill="#484f58"/>
+  <rect x="402" y="268" width="10" height="38" fill="#3b434e"/>
+  <rect x="386" y="302" width="42" height="6" fill="#262c36"/>
+
+  <!-- Wall Clock -->
+  <circle cx="688" cy="76" r="24" fill="#f2ece1" stroke="#0d1117" stroke-width="4"/>
+  <line x1="688" y1="76" x2="679" y2="69" stroke="#161b22" stroke-width="3" stroke-linecap="round"/>
+  <line class="clock-min" x1="688" y1="76" x2="702" y2="68" stroke="#161b22" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="688" cy="76" r="2.5" fill="#161b22"/>
+
+  <!-- Bookshelves (Books = Languages) -->
+  <rect x="600" y="168" width="150" height="10" fill="#6e4d38"/>
+  <rect x="612" y="130" width="22" height="38" fill="#f7df1e"/>
+  <rect x="612" y="138" width="22" height="4" fill="#d4be17"/>
+  <rect x="638" y="132" width="20" height="36" fill="#3178c6"/>
+  <rect x="638" y="140" width="20" height="4" fill="#58a6ff"/>
+  <rect x="662" y="136" width="14" height="32" fill="#f34b7d"/>
+  <rect x="680" y="138" width="12" height="30" fill="#39d353"/>
+  <rect x="696" y="142" width="10" height="26" fill="#a371f7"/>
+  <rect x="600" y="224" width="150" height="10" fill="#6e4d38"/>
+
+  <!-- Sleeping Orange Pixel Cat -->
+  <g>
+    <rect x="604" y="300" width="22" height="6" fill="#d9822b"/>
+    <rect x="626" y="292" width="42" height="18" fill="#f09d46"/>
+    <rect x="664" y="286" width="20" height="24" fill="#f09d46"/>
+    <rect x="666" y="278" width="6" height="8" fill="#f09d46"/>
+    <rect x="678" y="278" width="6" height="8" fill="#f09d46"/>
+    <rect x="674" y="294" width="6" height="2" fill="#3d240e"/>
+    <text class="mono z1" x="694" y="276" fill="#8b949e" font-size="14" font-weight="700">Z</text>
+    <text class="mono z2" x="706" y="264" fill="#8b949e" font-size="11" font-weight="700">z</text>
+  </g>
+</svg>
