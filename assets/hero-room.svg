@@ -142,16 +142,16 @@
     <!-- COMMITS_START -->
     <g class="log-scroll">
       <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="134" fill="#79c0ff">a98380e <tspan fill="#c9d1d9">Fix: Added limit to e…</tspan></text>
-      <text x="310" y="150" fill="#79c0ff">2f14e64 <tspan fill="#c9d1d9">Feat: Live submission…</tspan></text>
-      <text x="310" y="166" fill="#79c0ff">f95a3f5 <tspan fill="#c9d1d9">Fix: Annoying Warning…</tspan></text>
-      <text x="310" y="182" fill="#79c0ff">d073336 <tspan fill="#c9d1d9">Feat: Keyboard shortc…</tspan></text>
+      <text x="310" y="134" fill="#79c0ff">e672d98 <tspan fill="#c9d1d9">Feat: Rebuild UI on o…</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">fd3262f <tspan fill="#c9d1d9">Feat: Redesign UI and…</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">e407b0f <tspan fill="#c9d1d9">Chore: Stop tracking…</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">ddbccc7 <tspan fill="#c9d1d9">init</tspan></text>
       <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
       <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="230" fill="#79c0ff">a98380e <tspan fill="#c9d1d9">Fix: Added limit to e…</tspan></text>
-      <text x="310" y="246" fill="#79c0ff">2f14e64 <tspan fill="#c9d1d9">Feat: Live submission…</tspan></text>
-      <text x="310" y="262" fill="#79c0ff">f95a3f5 <tspan fill="#c9d1d9">Fix: Annoying Warning…</tspan></text>
-      <text x="310" y="278" fill="#79c0ff">d073336 <tspan fill="#c9d1d9">Feat: Keyboard shortc…</tspan></text>
+      <text x="310" y="230" fill="#79c0ff">e672d98 <tspan fill="#c9d1d9">Feat: Rebuild UI on o…</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">fd3262f <tspan fill="#c9d1d9">Feat: Redesign UI and…</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">e407b0f <tspan fill="#c9d1d9">Chore: Stop tracking…</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">ddbccc7 <tspan fill="#c9d1d9">init</tspan></text>
       <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
     </g>
     <!-- COMMITS_END -->
