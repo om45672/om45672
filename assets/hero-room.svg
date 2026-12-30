@@ -142,16 +142,16 @@
     <!-- COMMITS_START -->
     <g class="log-scroll">
       <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="134" fill="#79c0ff">7c93d9d <tspan fill="#c9d1d9">Solve 2293D Weight of…</tspan></text>
-      <text x="310" y="150" fill="#79c0ff">4029486 <tspan fill="#c9d1d9">Solve 2301C Learning…</tspan></text>
-      <text x="310" y="166" fill="#79c0ff">abca640 <tspan fill="#c9d1d9">Solve 719724E 11:58 P…</tspan></text>
-      <text x="310" y="182" fill="#79c0ff">2f622ba <tspan fill="#c9d1d9">Solve 2305G2 Leaf Fal…</tspan></text>
+      <text x="310" y="134" fill="#79c0ff">b812b68 <tspan fill="#c9d1d9">Solve 1156C Match Poi…</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">d8ca973 <tspan fill="#c9d1d9">Solve 1779C Least Pre…</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">d109bb0 <tspan fill="#c9d1d9">Feat: Release v1.3.0,…</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">9336713 <tspan fill="#c9d1d9">Solve 1684D Traps (Co…</tspan></text>
       <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
       <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="230" fill="#79c0ff">7c93d9d <tspan fill="#c9d1d9">Solve 2293D Weight of…</tspan></text>
-      <text x="310" y="246" fill="#79c0ff">4029486 <tspan fill="#c9d1d9">Solve 2301C Learning…</tspan></text>
-      <text x="310" y="262" fill="#79c0ff">abca640 <tspan fill="#c9d1d9">Solve 719724E 11:58 P…</tspan></text>
-      <text x="310" y="278" fill="#79c0ff">2f622ba <tspan fill="#c9d1d9">Solve 2305G2 Leaf Fal…</tspan></text>
+      <text x="310" y="230" fill="#79c0ff">b812b68 <tspan fill="#c9d1d9">Solve 1156C Match Poi…</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">d8ca973 <tspan fill="#c9d1d9">Solve 1779C Least Pre…</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">d109bb0 <tspan fill="#c9d1d9">Feat: Release v1.3.0,…</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">9336713 <tspan fill="#c9d1d9">Solve 1684D Traps (Co…</tspan></text>
       <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
     </g>
     <!-- COMMITS_END -->
