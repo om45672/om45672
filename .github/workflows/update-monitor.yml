@@ -1,9 +1,15 @@
-name: Update Pixel Monitor Commits
+name: Update Profile Images
 
 on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_monitor.py"
+      - ".github/workflows/update-monitor.yml"
 
 permissions:
   contents: write
@@ -13,21 +19,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Update hero-room.svg with latest public commits
+      - name: Update commits, bookshelf and stats card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: om45672
         run: python3 scripts/update_monitor.py
 
+      # Runs even if one image failed to refresh, so the other is still published
       - name: Commit and push if changed
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet assets/hero-room.svg; then
-            git add assets/hero-room.svg
-            git commit -m "chore(monitor): update latest commits [skip ci]"
+          git add assets/hero-room.svg assets/stats-card.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(monitor): update profile images [skip ci]"
             git push
           else
             echo "No changes to commit."

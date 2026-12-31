@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Fetch latest public commits for om45672 and inject them into assets/hero-room.svg."""
+"""Refresh the profile README images from the GitHub API.
+
+- assets/hero-room.svg: latest public commits (monitor) and languages (bookshelf)
+- assets/stats-card.svg: GitHub stats card
+
+If a request fails, the affected image keeps its previous content and the script exits 1.
+"""
 
 from __future__ import annotations
 
 import html
 import json
 import os
-import re
 import sys
-import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -16,14 +20,20 @@ from pathlib import Path
 USERNAME = os.getenv("GITHUB_USERNAME", "om45672")
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 SVG_PATH = Path("assets/hero-room.svg")
+STATS_PATH = Path("assets/stats-card.svg")
 MAX_COMMITS = 4
 MAX_MSG_LEN = 22
 
 START_MARKER = "<!-- COMMITS_START -->"
 END_MARKER = "<!-- COMMITS_END -->"
+BOOKS_START = "<!-- BOOKS_START -->"
+BOOKS_END = "<!-- BOOKS_END -->"
+
+BOOKS_PER_SHELF = 7
+SHELF_TOPS = (168, 224)
 
 
-def github_get(url: str) -> dict | list:
+def github_get(url: str, body: dict | None = None) -> dict | list:
     headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
@@ -32,7 +42,9 @@ def github_get(url: str) -> dict | list:
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
 
-    req = urllib.request.Request(url, headers=headers)
+    req = urllib.request.Request(
+        url, headers=headers, data=json.dumps(body).encode() if body else None
+    )
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -55,12 +67,8 @@ def fetch_latest_commits() -> list[tuple[str, str]]:
     commits: list[tuple[str, str]] = []
     seen_shas: set[str] = set()
 
-    try:
-        data = github_get(url)
-        items = data.get("items", []) if isinstance(data, dict) else []
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
-        print(f"Warning: commit search failed ({exc}); keeping fallback.", file=sys.stderr)
-        items = []
+    data = github_get(url)
+    items = data.get("items", []) if isinstance(data, dict) else []
 
     for item in items:
         sha = (item.get("sha") or "")[:7]
@@ -124,31 +132,145 @@ def build_log_block(commits: list[tuple[str, str]]) -> str:
     return "\n".join(lines)
 
 
-def main() -> None:
-    if not SVG_PATH.exists():
-        print(f"Error: {SVG_PATH} not found.", file=sys.stderr)
-        sys.exit(1)
-
-    svg_content = SVG_PATH.read_text(encoding="utf-8")
-    if START_MARKER not in svg_content or END_MARKER not in svg_content:
-        print("Error: COMMITS_START / COMMITS_END markers missing in SVG.", file=sys.stderr)
-        sys.exit(1)
-
-    commits = fetch_latest_commits()
-    print(f"Fetched {len(commits)} public commit(s): {commits}")
-
-    new_block = f"{START_MARKER}\n{build_log_block(commits)}\n    {END_MARKER}"
-    pattern = re.compile(
-        rf"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
-        re.DOTALL,
+def search_count(kind: str, query: str) -> int:
+    data = github_get(
+        f"https://api.github.com/search/{kind}?q={urllib.parse.quote(query)}&per_page=1"
     )
-    updated_svg = pattern.sub(new_block, svg_content, count=1)
+    if data.get("incomplete_results"):
+        raise ValueError(f"incomplete search results for {query!r}")
+    return data["total_count"]
 
-    if updated_svg != svg_content:
-        SVG_PATH.write_text(updated_svg, encoding="utf-8")
-        print("Updated assets/hero-room.svg.")
-    else:
-        print("assets/hero-room.svg is already up to date.")
+
+def fetch_profile() -> tuple[dict[str, int], list[tuple[str, str]]]:
+    """Return (public stats, languages as (name, color), most-used first)."""
+    query = """query($login: String!, $after: String) {
+      user(login: $login) {
+        followers { totalCount }
+        repositories(first: 100, after: $after, ownerAffiliations: OWNER,
+                     isFork: false, privacy: PUBLIC) {
+          totalCount
+          pageInfo { hasNextPage endCursor }
+          nodes {
+            stargazerCount
+            languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
+              edges { size node { name color } }
+            }
+          }
+        }
+      }
+    }"""
+    stars, after = 0, None
+    sizes: dict[str, int] = {}
+    colors: dict[str, str] = {}
+    while True:
+        data = github_get(
+            "https://api.github.com/graphql",
+            {"query": query, "variables": {"login": USERNAME, "after": after}},
+        )
+        if data.get("errors"):
+            raise ValueError(f"GraphQL errors: {data['errors']}")
+        user = data["data"]["user"]
+        repos = user["repositories"]
+        for repo in repos["nodes"]:
+            stars += repo["stargazerCount"]
+            for edge in repo["languages"]["edges"]:
+                name = edge["node"]["name"]
+                sizes[name] = sizes.get(name, 0) + edge["size"]
+                colors[name] = edge["node"]["color"] or "#8b949e"
+        if not repos["pageInfo"]["hasNextPage"]:
+            break
+        after = repos["pageInfo"]["endCursor"]
+
+    stats = {
+        "Public Commits": search_count("commits", f"author:{USERNAME} is:public"),
+        "Pull Requests": search_count("issues", f"author:{USERNAME} type:pr is:public"),
+        "Merged PRs": search_count("issues", f"author:{USERNAME} type:pr is:public is:merged"),
+        "Public Repos": repos["totalCount"],
+        "Stars Earned": stars,
+        "Followers": user["followers"]["totalCount"],
+    }
+    ranked = sorted(sizes, key=lambda name: (-sizes[name], name))
+    return stats, [(name, colors[name]) for name in ranked]
+
+
+def build_books(languages: list[tuple[str, str]]) -> str:
+    """Draw one book per language, filling the top shelf first."""
+    lines = []
+    for i, (name, color) in enumerate(languages[: BOOKS_PER_SHELF * len(SHELF_TOPS)]):
+        shelf, slot = divmod(i, BOOKS_PER_SHELF)
+        height = (38, 34, 36, 30, 33, 28)[(slot + shelf * 2) % 6]
+        x, y = 606 + slot * 20, SHELF_TOPS[shelf] - height
+        lines.append(
+            f'  <g><title>{html.escape(name)}</title>'
+            f'<rect x="{x}" y="{y}" width="17" height="{height}" fill="{html.escape(color)}"/>'
+            f'<rect x="{x}" y="{y + 7}" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>'
+        )
+    return "\n".join(lines)
+
+
+def build_stats_card(stats: dict[str, int]) -> str:
+    cells = []
+    for i, (label, value) in enumerate(stats.items()):
+        x, y = 28 + (i % 3) * 144, 92 + (i // 3) * 64
+        cells.append(
+            f'  <text class="mono" x="{x}" y="{y}" fill="#e6edf3" font-size="24" '
+            f'font-weight="700">{value:,}</text>\n'
+            f'  <text class="sans" x="{x}" y="{y + 20}" fill="#8b949e" font-size="13">{label}</text>'
+        )
+    body = "\n".join(cells)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 467 195" width="467" height="195">
+  <style>
+    .mono {{ font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }}
+    .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }}
+  </style>
+  <rect x="1" y="1" width="465" height="193" rx="12" fill="#13171f" stroke="#262c36" stroke-width="1.5"/>
+  <text class="mono" x="28" y="42" fill="#39d353" font-size="13" font-weight="700" letter-spacing="2">&gt; GITHUB STATS</text>
+{body}
+</svg>
+"""
+
+
+def replace_block(svg: str, start: str, end: str, body: str) -> str:
+    if start not in svg or end not in svg:
+        sys.exit(f"Error: {start} / {end} markers missing in {SVG_PATH}.")
+    head, rest = svg.split(start, 1)
+    _, tail = rest.split(end, 1)
+    indent = head[head.rfind("\n") + 1 :]
+    return f"{head}{start}\n{body}\n{indent}{end}{tail}"
+
+
+def write_if_changed(path: Path, content: str) -> None:
+    if path.exists() and path.read_text(encoding="utf-8") == content:
+        print(f"{path} is already up to date.")
+        return
+    path.write_text(content, encoding="utf-8")
+    print(f"Updated {path}.")
+
+
+def main() -> None:
+    svg = SVG_PATH.read_text(encoding="utf-8")
+    failed = False
+    errors = (OSError, ValueError, KeyError, TypeError)
+
+    try:
+        commits = fetch_latest_commits()
+        print(f"Fetched {len(commits)} public commit(s): {commits}")
+        svg = replace_block(svg, START_MARKER, END_MARKER, build_log_block(commits))
+    except errors as exc:
+        failed = True
+        print(f"::error::Commit update failed, keeping previous: {exc!r}", file=sys.stderr)
+
+    try:
+        stats, languages = fetch_profile()
+        print(f"Stats: {stats}; languages: {[name for name, _ in languages]}")
+        svg = replace_block(svg, BOOKS_START, BOOKS_END, build_books(languages))
+        write_if_changed(STATS_PATH, build_stats_card(stats))
+    except errors as exc:
+        failed = True
+        print(f"::error::Stats update failed, keeping previous: {exc!r}", file=sys.stderr)
+
+    write_if_changed(SVG_PATH, svg)
+    sys.exit(1 if failed else 0)
 
 
 if __name__ == "__main__":

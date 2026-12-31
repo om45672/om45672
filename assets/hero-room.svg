@@ -111,21 +111,16 @@
     <rect x="114" y="272" width="32" height="38" fill="#8f4826"/>
   </g>
 
-  <!-- OM45672 Pixel Nameplate -->
+  <!-- OM PATEL Pixel Nameplate -->
   <rect x="306" y="34" width="188" height="38" rx="2" fill="#ece6d4" stroke="#0d1117" stroke-width="4"/>
-  <g transform="translate(318,43) scale(4)" fill="#161b22">
-    <rect x="0" y="0" width="5" height="1"/><rect x="0" y="4" width="5" height="1"/>
-    <rect x="0" y="1" width="1" height="3"/><rect x="4" y="1" width="1" height="3"/>
-    <rect x="6" y="0" width="1" height="5"/><rect x="10" y="0" width="1" height="5"/>
-    <rect x="7" y="1" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/>
-    <rect x="12" y="0" width="1" height="3"/><rect x="12" y="2" width="5" height="1"/><rect x="16" y="0" width="1" height="5"/>
-    <rect x="18" y="0" width="5" height="1"/><rect x="18" y="1" width="1" height="1"/>
-    <rect x="18" y="2" width="5" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="18" y="4" width="5" height="1"/>
-    <rect x="24" y="0" width="5" height="1"/><rect x="24" y="0" width="1" height="5"/>
-    <rect x="24" y="2" width="5" height="1"/><rect x="28" y="2" width="1" height="3"/><rect x="24" y="4" width="5" height="1"/>
-    <rect x="30" y="0" width="5" height="1"/><rect x="34" y="1" width="1" height="4"/>
-    <rect x="36" y="0" width="5" height="1"/><rect x="40" y="1" width="1" height="1"/>
-    <rect x="36" y="2" width="5" height="1"/><rect x="36" y="3" width="1" height="1"/><rect x="36" y="4" width="5" height="1"/>
+  <g transform="translate(314,43) scale(4)" fill="#161b22">
+    <rect x="0" y="0" width="5" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="0" y="4" width="5" height="1"/>
+    <rect x="6" y="0" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="6" y="1" width="2" height="1"/><rect x="9" y="1" width="2" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/>
+    <rect x="14" y="0" width="5" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="18" y="1" width="1" height="1"/><rect x="14" y="2" width="5" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/>
+    <rect x="20" y="0" width="5" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="24" y="1" width="1" height="1"/><rect x="20" y="2" width="5" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="24" y="3" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/>
+    <rect x="26" y="0" width="5" height="1"/><rect x="28" y="1" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="28" y="3" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/>
+    <rect x="32" y="0" width="5" height="1"/><rect x="32" y="1" width="1" height="1"/><rect x="32" y="2" width="4" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="32" y="4" width="5" height="1"/>
+    <rect x="38" y="0" width="1" height="1"/><rect x="38" y="1" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="38" y="4" width="5" height="1"/>
   </g>
 
   <!-- Desk Lamp & Warm Glow -->
@@ -188,14 +183,23 @@
 
   <!-- Bookshelves (Books = Languages) -->
   <rect x="600" y="168" width="150" height="10" fill="#6e4d38"/>
-  <rect x="612" y="130" width="22" height="38" fill="#f7df1e"/>
-  <rect x="612" y="138" width="22" height="4" fill="#d4be17"/>
-  <rect x="638" y="132" width="20" height="36" fill="#3178c6"/>
-  <rect x="638" y="140" width="20" height="4" fill="#58a6ff"/>
-  <rect x="662" y="136" width="14" height="32" fill="#f34b7d"/>
-  <rect x="680" y="138" width="12" height="30" fill="#39d353"/>
-  <rect x="696" y="142" width="10" height="26" fill="#a371f7"/>
   <rect x="600" y="224" width="150" height="10" fill="#6e4d38"/>
+  <!-- BOOKS_START -->
+  <g><title>C++</title><rect x="606" y="130" width="17" height="38" fill="#f34b7d"/><rect x="606" y="137" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>JavaScript</title><rect x="626" y="134" width="17" height="34" fill="#f1e05a"/><rect x="626" y="141" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>TypeScript</title><rect x="646" y="132" width="17" height="36" fill="#3178c6"/><rect x="646" y="139" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Rust</title><rect x="666" y="138" width="17" height="30" fill="#dea584"/><rect x="666" y="145" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>CSS</title><rect x="686" y="135" width="17" height="33" fill="#663399"/><rect x="686" y="142" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>HTML</title><rect x="706" y="140" width="17" height="28" fill="#e34c26"/><rect x="706" y="147" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>SCSS</title><rect x="726" y="130" width="17" height="38" fill="#c6538c"/><rect x="726" y="137" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Python</title><rect x="606" y="188" width="17" height="36" fill="#3572A5"/><rect x="606" y="195" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>PowerShell</title><rect x="626" y="194" width="17" height="30" fill="#012456"/><rect x="626" y="201" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Shell</title><rect x="646" y="191" width="17" height="33" fill="#89e051"/><rect x="646" y="198" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>C</title><rect x="666" y="196" width="17" height="28" fill="#555555"/><rect x="666" y="203" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Java</title><rect x="686" y="186" width="17" height="38" fill="#b07219"/><rect x="686" y="193" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Kotlin</title><rect x="706" y="190" width="17" height="34" fill="#A97BFF"/><rect x="706" y="197" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Procfile</title><rect x="726" y="188" width="17" height="36" fill="#3B2F63"/><rect x="726" y="195" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <!-- BOOKS_END -->
 
   <!-- Sleeping Orange Pixel Cat -->
   <g>

@@ -2,10 +2,10 @@
 
 <!-- ANIMATED PIXEL ROOM (AUTO-UPDATED EVERY 6 HOURS) -->
 <a href="https://github.com/om45672">
-  <img src="./assets/hero-room.svg" alt="OM45672 Pixel Dev Room" width="100%" />
+  <img src="./assets/hero-room.svg" alt="Om Patel Pixel Dev Room" width="100%" />
 </a>
 
-<sub>The monitor scrolls my latest public commits; the shelf holds a book for each language I write.</sub>
+<sub>The monitor scrolls my latest public commits; the shelf holds a book for each of my top languages.</sub>
 
 <br /><br />
 
@@ -40,7 +40,7 @@
 
 <!-- LIVE STATS STRIP -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=om45672&show_icons=true&bg_color=13171F&border_color=262C36&title_color=39D353&icon_color=39D353&text_color=E6EDF3&border_radius=12" height="165" alt="GitHub Stats" />
+  <img src="./assets/stats-card.svg" height="165" alt="GitHub Stats" />
   &nbsp;
   <img src="https://streak-stats.demolab.com?user=om45672&theme=github-dark-blue&background=13171F&border=262C36&stroke=262C36&ring=39D353&fire=39D353&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=39D353&sideLabels=8B949E&dates=8B949E&border_radius=12" height="165" alt="GitHub Streak" />
 </p>

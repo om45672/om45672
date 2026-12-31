@@ -9,6 +9,7 @@ on:
       - main
     paths-ignore:
       - "assets/hero-room.svg"
+      - "assets/stats-card.svg"
 
 permissions:
   contents: write
