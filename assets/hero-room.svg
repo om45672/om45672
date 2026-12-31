@@ -137,16 +137,16 @@
     <!-- COMMITS_START -->
     <g class="log-scroll">
       <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="134" fill="#79c0ff">eddfc64 <tspan fill="#c9d1d9">Feat: Half the size:…</tspan></text>
-      <text x="310" y="150" fill="#79c0ff">c32cb71 <tspan fill="#c9d1d9">Feat: Work with OCD o…</tspan></text>
-      <text x="310" y="166" fill="#79c0ff">f909e1c <tspan fill="#c9d1d9">Docs: Install from th…</tspan></text>
-      <text x="310" y="182" fill="#79c0ff">1dbd0d2 <tspan fill="#c9d1d9">Fix: The installation…</tspan></text>
+      <text x="310" y="134" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">3008220 <tspan fill="#c9d1d9">Feat: Faster C++, sev…</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">f8fde78 <tspan fill="#c9d1d9">Fix: Repo name</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">1d62922 <tspan fill="#c9d1d9">Bug fixes</tspan></text>
       <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
       <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="230" fill="#79c0ff">eddfc64 <tspan fill="#c9d1d9">Feat: Half the size:…</tspan></text>
-      <text x="310" y="246" fill="#79c0ff">c32cb71 <tspan fill="#c9d1d9">Feat: Work with OCD o…</tspan></text>
-      <text x="310" y="262" fill="#79c0ff">f909e1c <tspan fill="#c9d1d9">Docs: Install from th…</tspan></text>
-      <text x="310" y="278" fill="#79c0ff">1dbd0d2 <tspan fill="#c9d1d9">Fix: The installation…</tspan></text>
+      <text x="310" y="230" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">3008220 <tspan fill="#c9d1d9">Feat: Faster C++, sev…</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">f8fde78 <tspan fill="#c9d1d9">Fix: Repo name</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">1d62922 <tspan fill="#c9d1d9">Bug fixes</tspan></text>
       <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
     </g>
     <!-- COMMITS_END -->
@@ -191,8 +191,8 @@
   <g><title>Rust</title><rect x="666" y="138" width="17" height="30" fill="#dea584"/><rect x="666" y="145" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
   <g><title>CSS</title><rect x="686" y="135" width="17" height="33" fill="#663399"/><rect x="686" y="142" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
   <g><title>HTML</title><rect x="706" y="140" width="17" height="28" fill="#e34c26"/><rect x="706" y="147" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
-  <g><title>SCSS</title><rect x="726" y="130" width="17" height="38" fill="#c6538c"/><rect x="726" y="137" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
-  <g><title>Python</title><rect x="606" y="188" width="17" height="36" fill="#3572A5"/><rect x="606" y="195" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>Python</title><rect x="726" y="130" width="17" height="38" fill="#3572A5"/><rect x="726" y="137" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
+  <g><title>SCSS</title><rect x="606" y="188" width="17" height="36" fill="#c6538c"/><rect x="606" y="195" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
   <g><title>PowerShell</title><rect x="626" y="194" width="17" height="30" fill="#012456"/><rect x="626" y="201" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
   <g><title>Shell</title><rect x="646" y="191" width="17" height="33" fill="#89e051"/><rect x="646" y="198" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
   <g><title>C</title><rect x="666" y="196" width="17" height="28" fill="#555555"/><rect x="666" y="203" width="17" height="4" fill="#ffffff" opacity="0.3"/></g>
