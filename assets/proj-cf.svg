@@ -13,9 +13,9 @@
     <rect x="1" y="2" width="1" height="1" fill="#2e1522"/><rect x="4" y="2" width="1" height="1" fill="#2e1522"/>
     <rect x="1" y="4" width="4" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/>
   </g>
-  <text class="sans" x="118" y="46" fill="#e6edf3" font-size="17" font-weight="700">cp-boiler</text>
-  <text class="sans" x="118" y="68" fill="#8b949e" font-size="13">C++23 boilerplate &amp; algorithms for CP</text>
-  <text class="mono" x="118" y="102" fill="#39d353" font-size="12" font-weight="700">★ Templates</text>
-  <rect x="336" y="92" width="10" height="10" rx="2" fill="#f34b7d"/>
-  <text class="mono" x="352" y="101" fill="#8b949e" font-size="12">C++</text>
+  <text class="sans" x="118" y="46" fill="#e6edf3" font-size="17" font-weight="700">Codeforces_extension</text>
+  <text class="sans" x="118" y="68" fill="#8b949e" font-size="13">Editor beside Codeforces &amp; AtCoder tasks</text>
+  <text class="mono" x="118" y="102" fill="#39d353" font-size="12" font-weight="700">★ Chrome Web Store</text>
+  <rect x="292" y="92" width="10" height="10" rx="2" fill="#f1e05a"/>
+  <text class="mono" x="308" y="101" fill="#8b949e" font-size="12">JavaScript</text>
 </svg>

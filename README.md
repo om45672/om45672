@@ -59,8 +59,8 @@
     <img src="./assets/proj-http.svg" width="49%" alt="HTTP-Server-in-C" />
   </a>
   <br />
-  <a href="https://github.com/om45672/cp-boiler">
-    <img src="./assets/proj-cp.svg" width="49%" alt="cp-boiler" />
+  <a href="https://github.com/om45672/Codeforces_extension">
+    <img src="./assets/proj-cf.svg" width="49%" alt="Codeforces_extension" />
   </a>
   <a href="https://github.com/om45672/codegrid">
     <img src="./assets/proj-codegrid.svg" width="49%" alt="codegrid" />
