@@ -137,16 +137,16 @@
     <!-- COMMITS_START -->
     <g class="log-scroll">
       <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="134" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
-      <text x="310" y="150" fill="#79c0ff">3008220 <tspan fill="#c9d1d9">Feat: Faster C++, sev…</tspan></text>
-      <text x="310" y="166" fill="#79c0ff">f8fde78 <tspan fill="#c9d1d9">Fix: Repo name</tspan></text>
-      <text x="310" y="182" fill="#79c0ff">1d62922 <tspan fill="#c9d1d9">Bug fixes</tspan></text>
+      <text x="310" y="134" fill="#79c0ff">2f5ccf7 <tspan fill="#c9d1d9">Fix: Late Codeforces…</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">186de20 <tspan fill="#c9d1d9">Feat: Show the assign…</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">fe26bcf <tspan fill="#c9d1d9">Feat: Solve Codeforce…</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
       <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
       <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="230" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
-      <text x="310" y="246" fill="#79c0ff">3008220 <tspan fill="#c9d1d9">Feat: Faster C++, sev…</tspan></text>
-      <text x="310" y="262" fill="#79c0ff">f8fde78 <tspan fill="#c9d1d9">Fix: Repo name</tspan></text>
-      <text x="310" y="278" fill="#79c0ff">1d62922 <tspan fill="#c9d1d9">Bug fixes</tspan></text>
+      <text x="310" y="230" fill="#79c0ff">2f5ccf7 <tspan fill="#c9d1d9">Fix: Late Codeforces…</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">186de20 <tspan fill="#c9d1d9">Feat: Show the assign…</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">fe26bcf <tspan fill="#c9d1d9">Feat: Solve Codeforce…</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">940d5ac <tspan fill="#c9d1d9">Test: Wait long enoug…</tspan></text>
       <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
     </g>
     <!-- COMMITS_END -->
