@@ -137,16 +137,16 @@
     <!-- COMMITS_START -->
     <g class="log-scroll">
       <text x="310" y="118" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="134" fill="#79c0ff">046ff71 <tspan fill="#c9d1d9">Solve ABC490 D Colore…</tspan></text>
-      <text x="310" y="150" fill="#79c0ff">bd3c496 <tspan fill="#c9d1d9">Solve ABC490 C Belt&#x27;s…</tspan></text>
-      <text x="310" y="166" fill="#79c0ff">b56cbfb <tspan fill="#c9d1d9">Solve ABC490 B Ring o…</tspan></text>
-      <text x="310" y="182" fill="#79c0ff">68e281d <tspan fill="#c9d1d9">Solve ABC490 A Checko…</tspan></text>
+      <text x="310" y="134" fill="#79c0ff">74e13d5 <tspan fill="#c9d1d9">Solve 1379C Choosing…</tspan></text>
+      <text x="310" y="150" fill="#79c0ff">736ed21 <tspan fill="#c9d1d9">Solve 1380D Berserk A…</tspan></text>
+      <text x="310" y="166" fill="#79c0ff">b2221a6 <tspan fill="#c9d1d9">Solve 1381A1 Prefix F…</tspan></text>
+      <text x="310" y="182" fill="#79c0ff">af4ec3b <tspan fill="#c9d1d9">Solve 1381A2 Prefix F…</tspan></text>
       <text x="310" y="198" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
       <text x="310" y="214" fill="#39d353">$ git log --oneline</text>
-      <text x="310" y="230" fill="#79c0ff">046ff71 <tspan fill="#c9d1d9">Solve ABC490 D Colore…</tspan></text>
-      <text x="310" y="246" fill="#79c0ff">bd3c496 <tspan fill="#c9d1d9">Solve ABC490 C Belt&#x27;s…</tspan></text>
-      <text x="310" y="262" fill="#79c0ff">b56cbfb <tspan fill="#c9d1d9">Solve ABC490 B Ring o…</tspan></text>
-      <text x="310" y="278" fill="#79c0ff">68e281d <tspan fill="#c9d1d9">Solve ABC490 A Checko…</tspan></text>
+      <text x="310" y="230" fill="#79c0ff">74e13d5 <tspan fill="#c9d1d9">Solve 1379C Choosing…</tspan></text>
+      <text x="310" y="246" fill="#79c0ff">736ed21 <tspan fill="#c9d1d9">Solve 1380D Berserk A…</tspan></text>
+      <text x="310" y="262" fill="#79c0ff">b2221a6 <tspan fill="#c9d1d9">Solve 1381A1 Prefix F…</tspan></text>
+      <text x="310" y="278" fill="#79c0ff">af4ec3b <tspan fill="#c9d1d9">Solve 1381A2 Prefix F…</tspan></text>
       <text x="310" y="294" fill="#39d353">$ git status -s <tspan fill="#8b949e">clean</tspan></text>
     </g>
     <!-- COMMITS_END -->
